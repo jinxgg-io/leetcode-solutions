@@ -5,11 +5,11 @@ build-backend = "hatchling.build"
 [project]
 name = "cli_project"
 version = "0.1.0"
-description = "A sample command line Python application"
+description = "A command line Python application with Leetcode problems solutions"
 authors = [
-    {name = "Your Name", email = "your.email@example.com"}
+    { name = "Mariana Georgieva", email = "mariana@bites.io" }
 ]
-license = {text = "MIT"}
+license = { text = "MIT" }
 readme = "README.md"
 requires-python = ">=3.8"
 dependencies = [
